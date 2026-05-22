@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MAD Platformer - A Game That Hates You</title>
+    <script src="https://cdn.jsdelivr.net/npm/phaser@3.55.2/dist/phaser.js"></script>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: #1a1a2e;
+            font-family: Arial, sans-serif;
+        }
+        #game-container {
+            text-align: center;
+        }
+        #info {
+            color: #fff;
+            margin-top: 20px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <div id="game-container"></div>
+    <div id="info">
+        <p><strong>MAD PLATFORMER</strong> - A Game That Hates You</p>
+        <p>Arrow Keys or WASD to Move • SPACE to Jump</p>
+        <p id="frustration-meter">Frustration Level: 🙂</p>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
